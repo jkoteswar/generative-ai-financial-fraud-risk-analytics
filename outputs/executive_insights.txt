@@ -1,0 +1,5 @@
+- Analyzed 10,000 synthetic financial transactions; fraud rate is 1.88%.
+- Online channel has the highest fraud rate at 2.59%.
+- Utilities merchant category has the highest fraud rate at 2.41%.
+- Fraud transactions total $15,850.51.
+- Country mismatch, high amount, unusual hour, and high transaction velocity increase fraud risk.

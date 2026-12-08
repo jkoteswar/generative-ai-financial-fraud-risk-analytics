@@ -1,0 +1,7 @@
+{
+  "total_transactions": 10000,
+  "fraud_transactions": 188,
+  "fraud_rate_percent": 1.88,
+  "fraud_amount": 15850.51,
+  "average_transaction_amount": 82.19
+}

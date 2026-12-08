@@ -1,0 +1,2 @@
+total_transactions,fraud_transactions,fraud_rate_percent,fraud_amount,average_transaction_amount
+10000,188,1.88,15850.51,82.19
